@@ -40,7 +40,7 @@ export default async function Home() {
             </Button>
             <Button asChild variant="ghost">
               <a
-                href="https://github.com/your-handle/polymarket-embed"
+                href="https://github.com/Adithya1903/polymarket-embed"
                 target="_blank"
                 rel="noreferrer"
               >
